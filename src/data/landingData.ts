@@ -115,3 +115,9 @@ export const CTA_BANNER_DATA = {
   ctaLabel: "Mulai sekarang",
   footnote: "Tanpa kartu kredit · Gratis selamanya",
 };
+
+export const FOOTER_DATA = {
+  brandName: "UangJajan",
+  tagline: "Teman bertumbuh untuk setiap rupiahmu.",
+  copyrightBrand: "UangJajan",
+};

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowUpRight, Menu, Wallet, X } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import { APP_URL, NAV_LINKS } from "../data/landingData";
 
 export default function Navbar() {
@@ -10,7 +10,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <a href="#" className="flex items-center gap-2.5 text-lg font-bold text-brand-ink">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-forest text-brand-lime">
-            <Wallet className="h-5 w-5" aria-hidden="true" />
+            <img src="/uangjajanlogo.svg" alt="UangJajan Logo" className="h-8 w-8" />
           </span>
           <span>UangJajan</span>
         </a>
