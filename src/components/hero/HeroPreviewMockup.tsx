@@ -1,6 +1,5 @@
 import { ArrowDownLeft, ArrowUpRight, Check, Plus, Sparkles, Wallet } from "lucide-react";
-import { APP_URL } from "../../data/landingData";
-import { HERO_PREVIEW_DATA } from "../../data/landingData";
+import { APP_URL, HERO_PREVIEW_DATA } from "../../data/landingData";
 
 const MINI_TABS = ["Beranda", "Transaksi", "Target", "Laporan"];
 

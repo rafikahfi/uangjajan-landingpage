@@ -27,3 +27,12 @@ export interface StepItem {
   title: string;
   description: string;
 }
+
+export interface HeroActivityItem {
+  id: string;
+  initial: string;
+  title: string;
+  subtitle: string;
+  amount: string;
+  isPositive?: boolean;
+}

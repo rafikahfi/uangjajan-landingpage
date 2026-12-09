@@ -55,7 +55,9 @@ export default function FeatureCard({ card }: FeatureCardProps) {
 
         <p className={`mt-6 text-[11px] font-bold tracking-widest uppercase ${styles.code}`}>{card.code}</p>
 
-        <h3 className="mt-2.5 text-2xl font-extrabold tracking-tight sm:text-[1.7rem] sm:leading-snug">{card.title}</h3>
+        <h3 className="mt-2.5 text-2xl font-extrabold tracking-tight sm:text-[1.65rem] sm:leading-snug">
+          {card.title}
+        </h3>
 
         <p className={`mt-3 text-sm leading-relaxed ${styles.desc}`}>{card.description}</p>
       </div>

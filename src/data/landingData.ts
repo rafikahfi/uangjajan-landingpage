@@ -1,5 +1,49 @@
-import type { FeatureCardItem, NavLinkItem, StepItem } from "../types/landing";
+import type { FeatureCardItem, HeroActivityItem, NavLinkItem, StepItem } from "../types/landing";
 
+export const HERO_PREVIEW_DATA = {
+  greetingTitle: "Halo, Rafi!",
+  greetingSubtitle: "Atur uangmu hari ini.",
+  balance: "Rp2.450.000",
+  income: "Rp3.200.000",
+  expense: "Rp750.000",
+  goalTitle: "Laptop Impian",
+  goalAmount: "Rp4.250.000",
+  goalProgressText: "68% terkumpul",
+  goalProgressPercent: 68,
+  goalRemaining: "Rp 250.000",
+  floatingTopBadge: {
+    label: "Target tercapai",
+    value: "Laptop Impian",
+  },
+  floatingBottomBadge: {
+    label: "Hemat mingguan",
+    value: "Rp125.000",
+  },
+  activities: [
+    {
+      id: "1",
+      initial: "F",
+      title: "Makan siang",
+      subtitle: "Makanan · Hari ini",
+      amount: "-Rp35.000",
+    },
+    {
+      id: "2",
+      initial: "H",
+      title: "Uang saku bulanan",
+      subtitle: "Pemasukan · 12 Des",
+      amount: "+Rp500.000",
+      isPositive: true,
+    },
+    {
+      id: "3",
+      initial: "K",
+      title: "Kojek",
+      subtitle: "Transportasi · Kemarin",
+      amount: "-Rp18.000",
+    },
+  ] satisfies HeroActivityItem[],
+};
 export const APP_URL = "https://uangjajan-rky.vercel.app/";
 
 export const NAV_LINKS: NavLinkItem[] = [
