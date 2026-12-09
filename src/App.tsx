@@ -3,7 +3,7 @@ import FeaturesSection from "./components/features/FeaturesSection";
 import Footer from "./components/Footer";
 import HeroSection from "./components/hero/HeroSection";
 import HighlightStrip from "./components/highlight-strip/HighlightStrip";
-import HowItWorksSection from "./components/HowItWorksSection";
+import HowItWorksSection from "./components/how-it-works/HowItWorksSection";
 import Navbar from "./components/Navbar";
 
 export default function App() {

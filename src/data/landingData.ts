@@ -91,18 +91,18 @@ export const FEATURE_CARDS: FeatureCardItem[] = [
 
 export const HOW_IT_WORKS_STEPS: StepItem[] = [
   {
-    number: "1",
-    title: "Buka aplikasi UangJajan",
-    description: "Langsung masuk ke dashboard web dan mulai atur preferensi keuanganmu.",
+    number: "01",
+    title: "Buat akunmu",
+    description: "Pilih profil remaja atau anak, lalu mulai atur pengalamanmu.",
   },
   {
-    number: "2",
-    title: "Catat transaksi & target",
-    description: "Masukkan uang jajan harian, pengeluaran, serta target tabungan yang ingin dicapai.",
+    number: "02",
+    title: "Catat uangmu",
+    description: "Masukkan pemasukan dan pengeluaran sehari-hari dengan cepat.",
   },
   {
-    number: "3",
-    title: "Pantau laporan tiap periode",
-    description: "Cek proporsi pengeluaran dan alokasi dana supaya uangmu selalu terkendali.",
+    number: "03",
+    title: "Tumbuh jadi lebih bijak",
+    description: "Lihat pola, capai target, dan bangun kebiasaan finansial yang sehat.",
   },
 ];
