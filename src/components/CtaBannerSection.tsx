@@ -1,28 +1,54 @@
-import { ArrowRight } from "lucide-react";
-import { APP_URL } from "../data/landingData";
+import { ArrowUpRight } from "lucide-react";
+import { APP_URL, CTA_BANNER_DATA } from "../data/landingData";
 
 export default function CtaBannerSection() {
   return (
-    <section id="aplikasi" className="mx-auto max-w-6xl px-4 pt-6 pb-16 sm:px-6 lg:px-8 lg:pb-20">
-      <div className="rounded-3xl bg-brand-forest px-6 py-12 text-center text-white sm:px-10 sm:py-14">
-        <p className="text-xs font-bold tracking-widest text-brand-lime uppercase">SAATNYA MULAI</p>
-        <h2 className="mx-auto mt-3 max-w-xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-          Jadikan setiap rupiah <span className="text-brand-lime italic">lebih berarti.</span>
+    <section
+      id="aplikasi"
+      aria-labelledby="cta-banner-heading"
+      className="relative overflow-hidden bg-brand-forest px-4 py-16 text-center text-white sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+    >
+      {/* Subtle Concentric Decorative Circles */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-85 w-85 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/6 bg-white/3 sm:h-115 sm:w-115"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-55 w-55 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/3 sm:h-75 sm:w-75"
+      />
+
+      <div className="relative z-10 mx-auto max-w-3xl">
+        <div className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] text-brand-lime uppercase">
+          <span aria-hidden="true" className="h-px w-4 bg-brand-lime/70" />
+          <span>{CTA_BANNER_DATA.eyebrow}</span>
+        </div>
+
+        <h2
+          id="cta-banner-heading"
+          className="mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-[3.35rem] lg:leading-[1.1]"
+        >
+          {CTA_BANNER_DATA.titlePrefix}{" "}
+          <span className="block font-semibold text-brand-lime sm:inline">{CTA_BANNER_DATA.titleHighlight}</span>
         </h2>
-        <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-white/75">
-          Mulai catat transaksi dan atur target tabunganmu sekarang di aplikasi web UangJajan.
+
+        <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-white/75 sm:text-base">
+          {CTA_BANNER_DATA.description}
         </p>
-        <div className="mt-7">
+
+        <div className="mt-8">
           <a
             href={APP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-brand-lime px-7 py-3.5 text-sm font-extrabold text-brand-forest transition-transform hover:scale-[1.02]"
+            className="inline-flex items-center gap-2 rounded-full bg-brand-lime px-7 py-3.5 text-sm font-extrabold text-brand-forest shadow-md transition-transform hover:scale-[1.02] hover:brightness-105"
           >
-            <span>Mulai sekarang</span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <span>{CTA_BANNER_DATA.ctaLabel}</span>
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
+
+        <p className="mt-4 text-[11px] font-medium text-white/55">{CTA_BANNER_DATA.footnote}</p>
       </div>
     </section>
   );

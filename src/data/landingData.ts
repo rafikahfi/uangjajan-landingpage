@@ -106,3 +106,12 @@ export const HOW_IT_WORKS_STEPS: StepItem[] = [
     description: "Lihat pola, capai target, dan bangun kebiasaan finansial yang sehat.",
   },
 ];
+
+export const CTA_BANNER_DATA = {
+  eyebrow: "SAATNYA MULAI",
+  titlePrefix: "Jadikan setiap rupiah",
+  titleHighlight: "lebih berarti.",
+  description: "Mulai perjalanan finansialmu hari ini. Gratis, mudah, dan dibuat untukmu.",
+  ctaLabel: "Mulai sekarang",
+  footnote: "Tanpa kartu kredit · Gratis selamanya",
+};
