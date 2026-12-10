@@ -1,8 +1,6 @@
 import { ArrowUpRight, PlayCircle } from "lucide-react";
 import { APP_URL } from "../../data/landingData";
 
-const USER_INITIALS = ["A", "R", "D"];
-
 export default function HeroContent() {
   return (
     <div className="relative text-center lg:col-span-5 lg:text-left">
@@ -37,29 +35,6 @@ export default function HeroContent() {
           <PlayCircle className="h-4 w-4 text-brand-forest" aria-hidden="true" />
           <span>Lihat cara kerjanya</span>
         </a>
-      </div>
-
-      <div className="mt-7 flex items-center justify-center gap-3 lg:justify-start">
-        <div className="flex -space-x-2">
-          {USER_INITIALS.map((initial, idx) => (
-            <span
-              key={initial}
-              className={`flex h-8 w-8 items-center justify-center rounded-full border-2 border-brand-bg text-xs font-bold ${
-                idx === 0
-                  ? "bg-orange-200 text-orange-950"
-                  : idx === 1
-                    ? "bg-emerald-200 text-emerald-950"
-                    : "bg-lime-200 text-lime-950"
-              }`}
-            >
-              {initial}
-            </span>
-          ))}
-        </div>
-        <div className="text-left text-xs leading-tight">
-          <p className="font-extrabold text-brand-ink">4,9/5</p>
-          <p className="text-brand-muted">disukai pengguna muda</p>
-        </div>
       </div>
 
       {/* Subtle Lime Ring Accent on Mobile */}

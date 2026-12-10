@@ -1,5 +1,5 @@
 import { ArrowDownLeft, ArrowUpRight, Check, Plus, Sparkles, Wallet } from "lucide-react";
-import { APP_URL, HERO_PREVIEW_DATA } from "../../data/landingData";
+import { HERO_PREVIEW_DATA } from "../../data/landingData";
 
 const MINI_TABS = ["Beranda", "Transaksi", "Target", "Laporan"];
 
@@ -74,15 +74,10 @@ export default function HeroPreviewMockup() {
               </div>
             </div>
 
-            <a
-              href={APP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-brand-lime px-3.5 py-2 text-xs font-extrabold text-brand-forest transition-opacity hover:opacity-95"
-            >
+            <div className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-brand-lime px-3.5 py-2 text-xs font-extrabold text-brand-forest">
               <Plus className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Catat transaksi</span>
-            </a>
+            </div>
           </div>
 
           <div className="flex flex-col justify-between rounded-2xl bg-brand-lime p-4 text-brand-forest md:col-span-5">

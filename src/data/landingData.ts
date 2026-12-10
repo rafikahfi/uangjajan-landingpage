@@ -10,9 +10,9 @@ export const HERO_PREVIEW_DATA = {
   goalAmount: "Rp4.250.000",
   goalProgressText: "68% terkumpul",
   goalProgressPercent: 68,
-  goalRemaining: "Rp 250.000",
+  goalRemaining: "Rp2.000.000",
   floatingTopBadge: {
-    label: "Target tercapai",
+    label: "Target tabungan",
     value: "Laptop Impian",
   },
   floatingBottomBadge: {
