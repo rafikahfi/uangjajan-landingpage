@@ -11,28 +11,30 @@ export default function CtaBannerSection() {
       {/* Subtle Concentric Decorative Circles */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 h-85 w-85 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/6 bg-white/3 sm:h-115 sm:w-115"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/6 bg-white/3 sm:h-115 sm:w-115"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 h-55 w-55 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/3 sm:h-75 sm:w-75"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-52 w-52 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/3 sm:h-75 sm:w-75"
       />
 
-      <div className="relative z-10 mx-auto max-w-3xl">
-        <div className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] text-brand-lime uppercase">
-          <span aria-hidden="true" className="h-px w-4 bg-brand-lime/70" />
+      <div className="relative z-10 mx-auto max-w-2xl">
+        <div className="inline-flex items-center justify-center gap-2 text-[11px] font-bold tracking-[0.2em] text-brand-lime uppercase">
+          <span aria-hidden="true" className="hidden h-px w-4 bg-brand-lime/70 lg:inline-block" />
           <span>{CTA_BANNER_DATA.eyebrow}</span>
         </div>
 
         <h2
           id="cta-banner-heading"
-          className="mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-[3.35rem] lg:leading-[1.1]"
+          className="mx-auto mt-4 max-w-[14ch] text-4xl font-extrabold leading-[1.06] tracking-tight text-white sm:max-w-none sm:text-5xl sm:leading-[1.1] lg:text-[3.35rem]"
         >
           {CTA_BANNER_DATA.titlePrefix}{" "}
-          <span className="block font-semibold text-brand-lime sm:inline">{CTA_BANNER_DATA.titleHighlight}</span>
+          <span className="mt-1 block font-semibold text-brand-lime sm:mt-0 sm:inline">
+            {CTA_BANNER_DATA.titleHighlight}
+          </span>
         </h2>
 
-        <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-white/75 sm:text-base">
+        <p className="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-white/75 sm:max-w-lg sm:text-base">
           {CTA_BANNER_DATA.description}
         </p>
 
