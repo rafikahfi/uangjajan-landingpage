@@ -59,9 +59,10 @@ export const HERO_STRIP_ITEMS: string[] = ["Catat transaksi", "Atur tabungan", "
 export const FEATURE_CARDS: FeatureCardItem[] = [
   {
     id: "expense-tracking",
-    code: "01 — CATAT",
-    title: "Tahu ke mana uangmu pergi.",
-    description: "Catat pemasukan dan pengeluaran dalam hitungan detik. Ringkas, rapi, tanpa ribet.",
+    code: "01 — TRANSAKSI",
+    title: "Pantau ke mana uangmu pergi.",
+    description:
+      "Catat pemasukan, pengeluaran, dan tabungan dalam satu tempat. Semua transaksi tersusun rapi dan mudah dipantau.",
     theme: "forest",
     visualType: "chart",
     bars: [28, 46, 36, 56, 32, 72, 42],
@@ -70,7 +71,7 @@ export const FEATURE_CARDS: FeatureCardItem[] = [
   {
     id: "goal-progress",
     code: "02 — TARGET",
-    title: "Impian terasa makin dekat.",
+    title: "Raih target tabunganmu",
     description: "Buat target tabungan dan pantau progresnya. Sedikit demi sedikit tetap berarti.",
     theme: "lime",
     visualType: "goal",
@@ -79,8 +80,8 @@ export const FEATURE_CARDS: FeatureCardItem[] = [
   },
   {
     id: "smart-insight",
-    code: "03 — PAHAMI",
-    title: "Belajar dari kebiasaanmu.",
+    code: "03 — LAPORAN",
+    title: "Pahami kondisi keuanganmu.",
     description: "Dapatkan ringkasan yang mudah dimengerti agar keputusan berikutnya semakin baik.",
     theme: "light",
     visualType: "insight",

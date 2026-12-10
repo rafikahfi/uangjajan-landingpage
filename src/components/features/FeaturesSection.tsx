@@ -24,7 +24,7 @@ export default function FeaturesSection() {
         </div>
 
         <p className="max-w-sm text-sm leading-relaxed text-brand-muted">
-          Dari uang saku sampai target impian, semua jadi lebih mudah dipahami dan menyenangkan dijalani.
+          Catat transaksi, atur anggaran, dan pantau tabunganmu dalam satu aplikasi yang praktis dan mudah digunakan
         </p>
       </div>
 
