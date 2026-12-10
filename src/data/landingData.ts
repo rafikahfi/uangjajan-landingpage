@@ -54,7 +54,7 @@ export const NAV_LINKS: NavLinkItem[] = [
 
 export const HIGHLIGHT_STRIP_LABEL = "Lebih dari sekadar catatan uang";
 
-export const HERO_STRIP_ITEMS: string[] = ["Catat sekejap", "Target lebih dekat", "Belajar lebih bijak"];
+export const HERO_STRIP_ITEMS: string[] = ["Catat transaksi", "Atur tabungan", "Pantau keuangan"];
 
 export const FEATURE_CARDS: FeatureCardItem[] = [
   {
