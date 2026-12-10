@@ -1,75 +1,86 @@
-# React + TypeScript + Vite
+# UangJajan Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page for **UangJajan**, a personal finance management application designed to help users track transactions, manage savings goals, and monitor their financial activities.
 
-Currently, two official plugins are available:
+Built with React, TypeScript, Vite, and Tailwind CSS, this landing page introduces UangJajan's features, highlights its benefits, and provides easy access to the main application.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live Website:** https://rafikahfi.github.io/uangjajan-landingpage/
 
-## React Compiler
+**Main Application:** https://uangjajan-rky.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **React** — Building reusable and component-based user interfaces.
+- **TypeScript** — Providing static typing for more maintainable code.
+- **Vite** — Development server and production build tool.
+- **Tailwind CSS v4** — Styling the interface using utility classes and custom theme configuration.
+- **Lucide React** — Providing consistent interface icons.
+- **GitHub Pages** — Hosting the landing page.
+- **GitHub Actions** — Automating the build and deployment process.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Landing Page Sections
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Hero** — Introduces UangJajan with a brief description and direct access to the application.
+- **Highlight Strip** — Highlights the main capabilities of UangJajan.
+- **Features** — Presents transaction tracking, savings goals, and financial reports.
+- **How It Works** — Explains how users can get started and use UangJajan, including its PWA installation support.
+- **Call to Action** — Encourages visitors to try the application.
+- **Footer** — Provides additional navigation and information.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Getting Started
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Clone Repository
 
+```bash
+git clone https://github.com/rafikahfi/uangjajan-landingpage.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### 2. Navigate to Project Directory
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd uangjajan-landingpage
 ```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run Development Server
+
+```bash
+npm run dev
+```
+
+The development server will display a local URL, usually `http://localhost:5173`.
+
+## Build for Production
+
+To generate an optimized production build:
+
+```bash
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+The generated production files are stored in the `dist` directory.
+
+## Deployment
+
+This landing page is hosted on **GitHub Pages** and deployed automatically using **GitHub Actions**.
+
+Every push to the `main` branch triggers the deployment workflow, which builds the project and publishes the generated files from the `dist` directory.
+
+## Related Project
+
+- **UangJajan Application:** https://github.com/rafikahfi/uangjajan
+
+---
+
+Developed as part of the UangJajan project. © rafikahfi 2026.
