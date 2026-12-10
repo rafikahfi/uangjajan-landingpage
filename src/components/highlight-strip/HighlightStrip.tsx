@@ -4,10 +4,10 @@ import HighlightStripItem from "./HighlightStripItem";
 export default function HighlightStrip() {
   return (
     <section aria-label="Sorotan utama" className="bg-brand-forest text-white">
-      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-4 py-12 text-xs sm:flex-row sm:items-center sm:gap-4 sm:px-6 lg:px-8">
-        <span className="font-medium text-white/75">{HIGHLIGHT_STRIP_LABEL}</span>
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-10 text-center sm:flex-row sm:gap-4 sm:py-4 sm:px-6 sm:text-left lg:px-8">
+        <span className="text-xs font-medium text-white/70">{HIGHLIGHT_STRIP_LABEL}</span>
 
-        <div className="flex flex-wrap items-center gap-4 font-semibold text-brand-lime sm:gap-6 sm:text-sm">
+        <div className="flex flex-col items-center gap-3 text-sm font-semibold text-brand-lime sm:flex-row sm:flex-wrap sm:gap-6">
           {HERO_STRIP_ITEMS.map((item, index) => (
             <HighlightStripItem key={item} label={item} showSeparator={index < HERO_STRIP_ITEMS.length - 1} />
           ))}
