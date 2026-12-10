@@ -47,7 +47,9 @@ export default function FeatureCard({ card }: FeatureCardProps) {
   const styles = getCardStyles(card.theme);
 
   return (
-    <article className={`flex flex-col justify-between rounded-3xl border p-6 shadow-xs sm:p-7 ${styles.wrapper}`}>
+    <article
+      className={`flex flex-col justify-between rounded-3xl border p-6 text-left shadow-xs sm:p-7 ${styles.wrapper}`}
+    >
       <div>
         <div className={`flex h-10 w-10 items-center justify-center rounded-xl ${styles.iconBox}`}>
           {renderTopIcon(card.visualType)}
