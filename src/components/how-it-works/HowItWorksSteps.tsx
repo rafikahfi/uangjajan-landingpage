@@ -5,7 +5,7 @@ export default function HowItWorksSteps() {
   return (
     <div className="lg:col-span-7">
       <div className="text-center lg:text-left">
-        <div className="inline-flex items-center justify-center gap-2 text-[11px] font-bold tracking-[0.18em] text-brand-forest uppercase lg:justify-start">
+        <div className="inline-flex items-center justify-center gap-2 text-sm font-bold tracking-[0.18em] text-brand-forest uppercase lg:justify-start">
           <span aria-hidden="true" className="hidden h-px w-4 bg-brand-lime lg:inline-block" />
           <span>MULAI DALAM SATU MENIT</span>
         </div>
@@ -22,7 +22,7 @@ export default function HowItWorksSteps() {
         {HOW_IT_WORKS_STEPS.map((step, index) => (
           <li key={step.number} className="flex items-start gap-4 py-5 first:pt-0">
             <span
-              className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[11px] font-extrabold ${
+              className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-sm font-extrabold ${
                 index === 0 ? "bg-brand-lime text-brand-forest" : "bg-black/6 text-brand-muted"
               }`}
             >

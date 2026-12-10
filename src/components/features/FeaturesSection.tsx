@@ -10,7 +10,7 @@ export default function FeaturesSection() {
     >
       <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:items-end md:text-left">
         <div>
-          <div className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.18em] text-brand-forest uppercase">
+          <div className="inline-flex items-center gap-2 text-sm font-bold tracking-[0.18em] text-brand-forest uppercase">
             <span aria-hidden="true" className="hidden h-px w-4 bg-brand-lime lg:inline-block" />
             <span>DIBUAT UNTUK KESEHARIANMU</span>
           </div>

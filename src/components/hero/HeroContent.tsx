@@ -6,7 +6,7 @@ const USER_INITIALS = ["A", "R", "D"];
 export default function HeroContent() {
   return (
     <div className="relative text-center lg:col-span-5 lg:text-left">
-      <div className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.18em] text-brand-forest uppercase">
+      <div className="inline-flex items-center gap-2 text-sm font-bold tracking-[0.18em] text-brand-forest uppercase">
         <span aria-hidden="true" className="hidden h-px w-4 bg-brand-lime lg:inline-block" />
         <span>TEMAN FINANSIAL ANAK MUDA INDONESIA</span>
       </div>
