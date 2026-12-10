@@ -93,18 +93,25 @@ export const FEATURE_CARDS: FeatureCardItem[] = [
 export const HOW_IT_WORKS_STEPS: StepItem[] = [
   {
     number: "01",
-    title: "Buat akunmu",
-    description: "Pilih profil remaja atau anak, lalu mulai atur pengalamanmu.",
+    title: "Mulai dengan mudah",
+    description: "Masuk menggunakan Google atau langsung coba sebagai Guest.",
   },
   {
     number: "02",
-    title: "Catat uangmu",
-    description: "Masukkan pemasukan dan pengeluaran sehari-hari dengan cepat.",
+    title: "Catat aktivitas keuanganmu",
+    description: "Tambahkan pemasukan, pengeluaran, dan tabungan sehari-hari.",
   },
   {
     number: "03",
-    title: "Tumbuh jadi lebih bijak",
-    description: "Lihat pola, capai target, dan bangun kebiasaan finansial yang sehat.",
+    title: "Pantau perkembanganmu",
+    description: "Lihat laporan keuangan, kelola anggaran, dan pantau target tabungan.",
+  },
+
+  {
+    number: "04",
+    title: "Pasang UangJajan di HP",
+    description:
+      "Tambahkan UangJajan ke layar utama dan akses seperti aplikasi biasa, tanpa perlu mengunduh dari Play Store.",
   },
 ];
 
