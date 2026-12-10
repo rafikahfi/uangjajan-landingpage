@@ -6,11 +6,11 @@ export default function HowItWorksPhoneMockup() {
 
   return (
     <div className="lg:col-span-5">
-      <div className="relative overflow-hidden rounded-3xl border border-black/5 bg-[#e9ece6] px-6 py-8 sm:px-8 sm:py-10">
-        {/* Decorative Lime Glow */}
+      <div className="relative overflow-hidden rounded-3xl border border-black/5 bg-[#e9ece6] px-5 py-8 sm:px-8 sm:py-10">
+        {/* Decorative Lime Ring / Glow */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-10 -right-10 h-44 w-44 rounded-full bg-brand-lime/75"
+          className="pointer-events-none absolute top-1/2 left-1/2 h-56 w-56 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-lime/70 sm:h-64 sm:w-64"
         />
 
         {/* Phone Frame */}
@@ -27,7 +27,7 @@ export default function HowItWorksPhoneMockup() {
           </div>
 
           {/* Balance */}
-          <div className="mt-2">
+          <div className="mt-2 text-left">
             <p className="text-[11px] text-brand-muted">Total saldo kamu</p>
             <p className="mt-0.5 text-2xl font-extrabold tracking-tight text-brand-ink">{HERO_PREVIEW_DATA.balance}</p>
           </div>
@@ -44,7 +44,7 @@ export default function HowItWorksPhoneMockup() {
           </a>
 
           {/* Mini Activity List */}
-          <div className="mt-4 space-y-2.5">
+          <div className="mt-4 space-y-2.5 text-left">
             {previewActivities.map((item) => (
               <div
                 key={item.id}

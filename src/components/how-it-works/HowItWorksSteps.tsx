@@ -4,16 +4,28 @@ import { APP_URL, HOW_IT_WORKS_STEPS } from "../../data/landingData";
 export default function HowItWorksSteps() {
   return (
     <div className="lg:col-span-7">
-      <p className="text-xs font-bold tracking-widest text-brand-forest uppercase">MULAI DALAM SATU MENIT</p>
+      <div className="text-center lg:text-left">
+        <div className="inline-flex items-center justify-center gap-2 text-[11px] font-bold tracking-[0.18em] text-brand-forest uppercase lg:justify-start">
+          <span aria-hidden="true" className="hidden h-px w-4 bg-brand-lime lg:inline-block" />
+          <span>MULAI DALAM SATU MENIT</span>
+        </div>
 
-      <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-brand-ink sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12]">
-        Simpel dari awal, <span className="font-normal text-brand-muted">berguna seterusnya.</span>
-      </h2>
+        <h2
+          id="how-it-works-heading"
+          className="mt-3 text-3xl font-extrabold tracking-tight text-brand-ink sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12]"
+        >
+          Simpel dari awal, <span className="block font-normal text-brand-muted sm:inline">berguna seterusnya.</span>
+        </h2>
+      </div>
 
-      <ol className="mt-8 divide-y divide-black/10 border-b border-black/10">
-        {HOW_IT_WORKS_STEPS.map((step) => (
+      <ol className="mt-8 divide-y divide-black/10 border-b border-black/10 text-left">
+        {HOW_IT_WORKS_STEPS.map((step, index) => (
           <li key={step.number} className="flex items-start gap-4 py-5 first:pt-0">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-brand-lime/35 text-[11px] font-extrabold text-brand-forest">
+            <span
+              className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[11px] font-extrabold ${
+                index === 0 ? "bg-brand-lime text-brand-forest" : "bg-black/6 text-brand-muted"
+              }`}
+            >
               {step.number}
             </span>
             <div>
@@ -24,7 +36,7 @@ export default function HowItWorksSteps() {
         ))}
       </ol>
 
-      <div className="mt-7">
+      <div className="mt-7 flex justify-center lg:justify-start">
         <a
           href={APP_URL}
           target="_blank"
